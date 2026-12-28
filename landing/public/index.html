@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MLBB Tournament — register your team in Telegram</title>
+  <meta name="description" content="Create a Mobile Legends team, share an invite code and lock in your five, all inside Telegram.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="logo" href="#">MLBB<span>Cup</span></a>
+    <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a class="btn small" href="#waitlist">Join waitlist</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">Mobile Legends: Bang Bang</p>
+      <h1>Your five, locked in<br>before the first match.</h1>
+      <p class="lead">A Telegram bot for tournament sign-ups. Captains create a team, share one code, and the roster fills itself.</p>
+      <p class="actions"><a class="btn" href="#waitlist">Join the waitlist</a><a class="btn ghost" href="#features">See how it works</a></p>
+    </section>
+
+    <section class="wrap" id="features">
+      <h2>Everything registration needs</h2>
+      <div class="grid">
+        <article><h3>Create a team</h3><p>The captain names the team and is registered automatically.</p></article>
+        <article><h3>Invite by code</h3><p>Teammates join with a private MLBB-XXXXXX code.</p></article>
+        <article><h3>Five-player limit</h3><p>One captain, up to four teammates, one team per account.</p></article>
+        <article><h3>Live rosters</h3><p>See your lineup and every registered team in the chat.</p></article>
+        <article><h3>Open and close</h3><p>Admins control the registration window with one command.</p></article>
+        <article><h3>CSV export</h3><p>Download teams and players to build your bracket.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap" id="pricing">
+      <h2>Pricing for organisers</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col"><span class="sr">Feature</span></th>
+              <th scope="col">Community<b>$0</b></th>
+              <th scope="col" class="hot">Organiser<b>$19<small>/event</small></b></th>
+              <th scope="col">League<b>$49<small>/month</small></b></th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Teams</th><td>8</td><td class="hot">64</td><td>Unlimited</td></tr>
+            <tr><th scope="row">Team codes and rosters</th><td>✓</td><td class="hot">✓</td><td>✓</td></tr>
+            <tr><th scope="row">CSV export</th><td>—</td><td class="hot">✓</td><td>✓</td></tr>
+            <tr><th scope="row">Custom tournament name</th><td>—</td><td class="hot">✓</td><td>✓</td></tr>
+            <tr><th scope="row">Priority support</th><td>—</td><td class="hot">—</td><td>✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wrap waitlist" id="waitlist">
+      <h2>Get in before registration opens</h2>
+      <p>Leave your email and we'll tell you when sign-ups start.</p>
+      <form id="form" novalidate>
+        <label class="sr" for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn" type="submit">Join waitlist</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <footer class="wrap">Not affiliated with or endorsed by Moonton.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
